@@ -34,3 +34,6 @@ export const SOCIAL = {
   twitter: "#",
   blog: "#",
 };
+
+export const BASE_URL =
+  import.meta.env.MODE === "production" ? "https://koseyasu.github.io/practice-react-portfolio/" : "";
